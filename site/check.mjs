@@ -22,7 +22,7 @@ for(const p of inventory.pages){
  for(const match of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)){
   const url=match[1];assert.ok(paths.has(url)||fs.existsSync(path.join(dist,url.slice(1))),p.url+' broken '+url);links++;
  }
- for(const match of html.matchAll(/href="https:\/\/wa\.me\/(\d+)/g))assert.equal(match[1],'5541991217114');
+ for(const match of html.matchAll(/href="https:\/\/wa\.me\/(\d+)/g))assert.equal(match[1],'554130134692');
 }
 for(const [from,to] of redirects){assert.ok(paths.has(to)||to==='/sitemap.xml',from+' redirect target');assert.ok(!redirects.has(to),'redirect chain');}
 const live=JSON.parse(fs.readFileSync(path.join(root,'audit/live-location-paths.json')));

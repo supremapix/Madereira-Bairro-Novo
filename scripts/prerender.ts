@@ -643,7 +643,7 @@ export function generateRouteData(): RouteMeta[] {
   routes.push({
     path: 'contato',
     title: 'Contato & Localização | Madeireira Bairro Novo Curitiba - PR',
-    description: 'Fale com a Madeireira Bairro Novo em Curitiba. Faça sua cotação pelo WhatsApp (41) 99121-7114 ou telefone (41) 3013-4692. Localizada no Sítio Cercado.',
+    description: 'Fale com a Madeireira Bairro Novo em Curitiba. Faça sua cotação pelo WhatsApp (41) 3013-4692 ou telefone (41) 3013-4692. Localizada no Sítio Cercado.',
     canonical: `${COMPANY_DATA.canonicalUrl}/contato`,
     h1: 'Contato e Localização da Madeireira Bairro Novo',
     contentHtml: `

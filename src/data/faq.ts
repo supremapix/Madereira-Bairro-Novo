@@ -28,7 +28,7 @@ export const FAQ_DATA: FAQItem[] = [
   },
   {
     question: 'Como solicitar um orçamento de madeira rápido via WhatsApp?',
-    answer: 'Basta clicar no botão do WhatsApp disponível em qualquer página do nosso site ou enviar sua lista de materiais para o número (41) 99121-7114. Nossa equipe técnica responde em minutos!',
+    answer: 'Basta clicar no botão do WhatsApp disponível em qualquer página do nosso site ou enviar sua lista de materiais para o número (41) 3013-4692. Nossa equipe técnica responde em minutos!',
     category: 'Atendimento e Condições'
   },
   {

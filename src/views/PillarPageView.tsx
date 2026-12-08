@@ -363,7 +363,7 @@ export function PillarPageView({ onOpenBudget }: { onOpenBudget?: (slug?: string
                   className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-black py-3 px-4 rounded-xl text-xs flex items-center justify-center gap-2 transition-all shadow-lg active:scale-95"
                 >
                   <MessageCircle className="w-4 h-4" />
-                  <span>WhatsApp: (41) 99121-7114</span>
+                  <span>WhatsApp: (41) 3013-4692</span>
                 </a>
 
                 <a

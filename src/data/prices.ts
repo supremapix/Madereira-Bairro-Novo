@@ -469,7 +469,7 @@ export const PRICE_FAQS = [
   {
     question: 'Como receber um orçamento detalhado com cálculo de corte?',
     answer:
-      'Basta enviar sua lista de materiais (bitolas, comprimentos e quantidades) diretamente para o nosso WhatsApp oficial (41) 99121-7114. Nossa equipe técnica responde em poucos minutos com o quantitativo de m³ e os valores fechados com frete.'
+      'Basta enviar sua lista de materiais (bitolas, comprimentos e quantidades) diretamente para o nosso WhatsApp oficial (41) 3013-4692. Nossa equipe técnica responde em poucos minutos com o quantitativo de m³ e os valores fechados com frete.'
   }
 ];
 

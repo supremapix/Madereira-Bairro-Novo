@@ -29,7 +29,7 @@ if(volume){
     }
     result.textContent=`Volume geométrico: ${format(total)} m³. Confira as medidas efetivas na cotação.`;
     const message=`Olá! Gostaria de cotar madeira.\nProduto: ___\nEspessura × largura × comprimento: ${format(thickness)} cm × ${format(width)} cm × ${format(length)} m\nQuantidade: ${format(quantity)} ${quantity===1?'peça':'peças'}\nVolume geométrico estimado: ${format(total)} m³\nCEP: ___`;
-    quoteLink.href='https://wa.me/5541991217114?text='+encodeURIComponent(message);
+    quoteLink.href='https://wa.me/554130134692?text='+encodeURIComponent(message);
     quote.hidden=false;
   });
 }

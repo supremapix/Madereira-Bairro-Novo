@@ -5,8 +5,8 @@ export const locations = [
     "name": "Sítio Cercado",
     "type": "bairro",
     "url": "/bairro/sitio-cercado",
-    "heading": "Compra de madeira perto da loja",
-    "text": "Para uma compra no Sítio Cercado, organize a lista antes de combinar a retirada. Se a necessidade for caixaria, diferencie as tábuas que compõem as fôrmas dos sarrafos previstos para sua montagem. Envie a relação do profissional da obra para consultar o fornecimento.",
+    "heading": "Como preparar a retirada de madeira no Sítio Cercado",
+    "text": "Para retirar madeira na loja do Sítio Cercado, envie a lista antes de sair. Confirme quais peças podem ser separadas e anote a maior medida do pedido para planejar o transporte. Se precisar de tábuas e sarrafos para caixaria, mande as duas relações separadas, com quantidade por medida. Veja os <a href='/contato'>horários e a rota até a loja</a> antes de combinar a retirada.",
     "products": [
       "tabuas",
       "sarrafos",
@@ -18,8 +18,8 @@ export const locations = [
     "name": "Bairro Novo",
     "type": "bairro",
     "url": "/bairro/bairro-novo",
-    "heading": "Da lista da obra ao pedido",
-    "text": "Ao procurar madeira para uma obra no Bairro Novo, comece identificando a etapa de execução. Materiais para fôrmas e peças de cobertura têm funções diferentes e devem aparecer separados na cotação. Essa organização permite conferir cada item sem presumir que peças de mesmo comprimento sejam substitutas.",
+    "heading": "Como separar o orçamento por etapa da obra",
+    "text": "Para comparar orçamentos de madeira para uma obra no Bairro Novo, separe caixaria e telhado em duas listas. Escreva o nome de cada peça, a espessura, a largura, o comprimento e o número de unidades. Peças de mesmo comprimento não são necessariamente equivalentes. Use o <a href='/precos'>guia de comparação de cotações</a> para conferir se os dois orçamentos incluem as mesmas peças e se o frete foi cotado à parte.",
     "products": [
       "tabuas",
       "caibros",
@@ -31,8 +31,8 @@ export const locations = [
     "name": "Umbará",
     "type": "bairro",
     "url": "/bairro/umbara",
-    "heading": "Área externa: detalhe a exposição",
-    "text": "Para consultar deck ou pergolado com destino ao Umbará, descreva se a madeira ficará exposta à chuva ou protegida. Envie o desenho e os requisitos de acabamento e tratamento. O nome pinus sozinho não define adequação ao uso externo nem dispensa manutenção.",
+    "heading": "O que informar ao cotar madeira para área externa",
+    "text": "Se o deck ou pergolado for instalado em uma área aberta no Umbará, informe se vai pegar chuva direta e se alguma peça ficará próxima ao solo. Envie o desenho e os requisitos de acabamento e tratamento definidos no projeto. O nome pinus, sozinho, não confirma que a madeira serve para aquele uso. Antes de comparar propostas, veja <a href='/blog/pinus-autoclavado-cca-guia'>o que perguntar ao cotar pinus tratado</a>.",
     "products": [
       "deck",
       "pergolado",
@@ -44,8 +44,8 @@ export const locations = [
     "name": "Ganchinho",
     "type": "bairro",
     "url": "/bairro/ganchinho",
-    "heading": "Caixaria por etapa de execução",
-    "text": "Em um pedido de caixaria para o Ganchinho, separe os materiais por etapa prevista no projeto. Informe as peças que serão reaproveitadas e aquelas que precisam ser compradas. A lista de tábuas e chapas deve vir do planejamento da obra, sem estimativa automática pela área construída.",
+    "heading": "Como pedir madeira para caixaria por etapa",
+    "text": "Para cotar madeira de caixaria no Ganchinho, mande a lista da primeira etapa da obra e indique o que já tem para reaproveitar. Separe as chapas inteiras das tábuas e sarrafos por medida, para não pedir o mesmo material duas vezes. Se houver mais de uma etapa, <a href='/regioes-atendidas'>consulte o frete e o recebimento</a> antes de decidir se vale reunir os pedidos.",
     "products": [
       "tabuas",
       "madeirite",

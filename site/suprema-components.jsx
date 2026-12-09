@@ -1,6 +1,6 @@
 import React, {useEffect,useRef,useState} from 'react';
 import {Heart, Share2, Phone, MessageCircle, ArrowUp, Copy, X, ExternalLink} from 'lucide-react';
-export function SupremaCredit({logo='/images/suprema-logo.webp'}){
+export function SupremaCredit({logo='https://img.supremamidia.com/suprema-img.png'}){
  return <a id="developer-suprema-link" className="suprema-credit flex items-center gap-2" href="https://supremasite.com.br" aria-label="Desenvolvido com carinho por Suprema Sites Express"><span>Desenvolvido com <Heart className="credit-heart" aria-hidden="true" size={17} fill="currentColor"/> por <strong>Suprema Sites Express</strong></span><img src={logo} alt="Suprema Mídia, logo oficial" width="194" height="55" loading="lazy" decoding="async"/></a>;
 }
 export function shareLinks({name,title,url,image}) {

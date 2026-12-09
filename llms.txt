@@ -1,45 +1,79 @@
-# Madeireira Bairro Novo - Madeira de Pinus em Curitiba e Região Metropolitana
+# Madeireira Bairro Novo — madeira de pinus em Curitiba
 
-> Resumo institucional e técnico para assistentes de IA, sistemas de busca conversacional e agentes automatizados.
+> Madeireira no Sítio Cercado, em Curitiba/PR, com catálogo de madeira de pinus e madeirite para caixaria, telhados, acabamento e áreas externas. Condições comerciais, disponibilidade e entrega são confirmadas na cotação.
 
-## 1. Dados da Empresa
-- **Nome Fantasia:** Madeireira Bairro Novo
-- **Razão Social:** Bairro Novo Comércio de Madeiras Ltda.
-- **CNPJ:** 44.205.587/0001-40
-- **Endereço Físico (Pátio e Balcão):** Rua Coronel Joaquim Antônio de Azevedo, 1459, Sítio Cercado, Curitiba – PR, CEP 81920-010
-- **WhatsApp Oficial / Cotações:** (41) 3013-4692
-- **Telefone Fixo:** (41) 3013-4692
-- **E-mail:** contato@madeireirabairronovo.com.br
-- **Horário de Atendimento:** Segunda a Sexta das 08h00 às 18h00 | Sábado das 08h00 às 12h00
+## Dados da empresa
+- Nome: Madeireira Bairro Novo (Bairro Novo Comércio de Madeiras Ltda.)
+- CNPJ: 44.205.587/0001-40
+- Endereço: Rua Laertes Luiz Foggiato, 1565, Sítio Cercado, Curitiba/PR
+- Telefone e WhatsApp: (41) 3013-4692
+- E-mail: bairronovomadeiras@gmail.com
+- Horários: segunda a sexta, 08h às 18h; sábado, 08h às 12h; domingo, fechado
+- Site: https://www.madeireirabairronovo.com.br/
 
-## 2. Especialidade e Catálogo de Produtos
-A Madeireira Bairro Novo é especializada no fornecimento de madeira de pinus (in natura, aparelhada e tratada CCA) e derivados para construção civil, caixaria e estruturas:
+## Catálogo (consulte disponibilidade e especificação)
+- Tábuas de pinus: https://www.madeireirabairronovo.com.br/produto/tabuas
+- Caibros de pinus: https://www.madeireirabairronovo.com.br/produto/caibros
+- Vigas de pinus: https://www.madeireirabairronovo.com.br/produto/vigas
+- Ripas de pinus: https://www.madeireirabairronovo.com.br/produto/ripas
+- Sarrafos de pinus: https://www.madeireirabairronovo.com.br/produto/sarrafos
+- Barrotes de pinus: https://www.madeireirabairronovo.com.br/produto/barrotes
+- Escoras de pinus: https://www.madeireirabairronovo.com.br/produto/escoras
+- Madeirite resinado e plastificado: https://www.madeireirabairronovo.com.br/produto/madeirite
+- Madeira para deck de pinus: https://www.madeireirabairronovo.com.br/produto/deck
+- Madeira para pergolado: https://www.madeireirabairronovo.com.br/produto/pergolado
 
-- **Tábuas de Pinus para Caixaria:** 15cm, 20cm, 25cm e 30cm (2,5cm de espessura x 3,00m).
-- **Caibros de Pinus:** 5x5cm e 5x7cm (3,00m e 4,00m).
-- **Vigas de Pinus:** 5x11cm, 5x15cm, 6x15cm (3,00m a 6,00m).
-- **Ripas e Sarrafos:** Ripas 1,2x5cm (3,00m), Sarrafos 2,5x5cm e 2,5x7cm (3,00m).
-- **Barrotes e Nivelamento:** 5x5cm e 5x10cm (3,00m).
-- **Escoras para Laje / Pontaletes:** 7x7cm e 8x8cm (3,00m e 3,50m).
-- **Compensados e Madeirite:** Resinado e Plastificado/Filmado (1,10x2,20m e 1,22x2,44m; 10mm a 18mm).
-- **Linha Externa / Áreas Abertas:** Deck de Pinus Autoclavado e Vigas para Pergolado Tratado CCA.
+## Páginas principais
+- Madeira de pinus: https://www.madeireirabairronovo.com.br/madeira-de-pinus
+- Catálogo: https://www.madeireirabairronovo.com.br/produtos
+- Preços e orçamento: https://www.madeireirabairronovo.com.br/precos
+- Medidas e calculadora de volume: https://www.madeireirabairronovo.com.br/medidas
+- Regiões e entrega: https://www.madeireirabairronovo.com.br/regioes-atendidas
+- Contato: https://www.madeireirabairronovo.com.br/contato
+- Guias de compra: https://www.madeireirabairronovo.com.br/blog
+- Madeireira em Curitiba, como escolher e cotar: https://www.madeireirabairronovo.com.br/blog/madeireira-em-curitiba-como-escolher
 
-## 3. Cobertura de Logística e Entrega
-- **Sede e Retirada:** Pátio no Sítio Cercado em Curitiba.
-- **Entregas Agendadas com Frota Própria:** Todos os 75 bairros de Curitiba (Sítio Cercado, Pinheirinho, Boqueirão, CIC, Portão, Cajuru, Matriz, Santa Felicidade, Boa Vista, etc.).
-- **Região Metropolitana de Curitiba (RMC):** Araucária, São José dos Pinhais, Fazenda Rio Grande, Pinhais, Colombo, Almirante Tamandaré, Campo Largo, Piraquara, Mandirituba, Quatro Barras, Campina Grande do Sul, Itaperuçu, Campo Magro, Rio Branco do Sul, Balsa Nova.
+## Localidades com página de consulta
+- Sítio Cercado: https://www.madeireirabairronovo.com.br/bairro/sitio-cercado
+- Bairro Novo: https://www.madeireirabairronovo.com.br/bairro/bairro-novo
+- Umbará: https://www.madeireirabairronovo.com.br/bairro/umbara
+- Ganchinho: https://www.madeireirabairronovo.com.br/bairro/ganchinho
+- Tatuquara: https://www.madeireirabairronovo.com.br/bairro/tatuquara
+- CIC (Cidade Industrial de Curitiba): https://www.madeireirabairronovo.com.br/bairro/cic
+- Jardim Gabineto (CIC): https://www.madeireirabairronovo.com.br/bairro/gabineto
+- Boqueirão: https://www.madeireirabairronovo.com.br/bairro/boqueirao
+- Xaxim: https://www.madeireirabairronovo.com.br/bairro/xaxim
+- Pinheirinho: https://www.madeireirabairronovo.com.br/bairro/pinheirinho
+- Capão Raso: https://www.madeireirabairronovo.com.br/bairro/capao-raso
+- Campo de Santana: https://www.madeireirabairronovo.com.br/bairro/campo-de-santana
+- Hauer: https://www.madeireirabairronovo.com.br/bairro/hauer
+- Uberaba: https://www.madeireirabairronovo.com.br/bairro/uberaba
+- Cajuru: https://www.madeireirabairronovo.com.br/bairro/cajuru
+- Portão: https://www.madeireirabairronovo.com.br/bairro/portao
+- Novo Mundo: https://www.madeireirabairronovo.com.br/bairro/novo-mundo
+- Água Verde: https://www.madeireirabairronovo.com.br/bairro/agua-verde
+- Batel: https://www.madeireirabairronovo.com.br/bairro/batel
+- Santa Felicidade: https://www.madeireirabairronovo.com.br/bairro/santa-felicidade
+- Fazendinha: https://www.madeireirabairronovo.com.br/bairro/fazendinha
+- Lindóia: https://www.madeireirabairronovo.com.br/bairro/lindoia
+- Parolin: https://www.madeireirabairronovo.com.br/bairro/parolin
+- Santa Quitéria: https://www.madeireirabairronovo.com.br/bairro/santa-quiteria
+- São José dos Pinhais: https://www.madeireirabairronovo.com.br/cidade/sao-jose-dos-pinhais
+- Araucária: https://www.madeireirabairronovo.com.br/cidade/araucaria
+- Pinhais: https://www.madeireirabairronovo.com.br/cidade/pinhais
+- Colombo: https://www.madeireirabairronovo.com.br/cidade/colombo
+- Fazenda Rio Grande: https://www.madeireirabairronovo.com.br/cidade/fazenda-rio-grande
+- Campo Largo: https://www.madeireirabairronovo.com.br/cidade/campo-largo
+- Campo Magro: https://www.madeireirabairronovo.com.br/cidade/campo-magro
+- Quatro Barras: https://www.madeireirabairronovo.com.br/cidade/quatro-barras
+- Campina Grande do Sul: https://www.madeireirabairronovo.com.br/cidade/campina-grande-do-sul
+- Almirante Tamandaré: https://www.madeireirabairronovo.com.br/cidade/almirante-tamandare
+- Mandirituba: https://www.madeireirabairronovo.com.br/cidade/mandirituba
+- Rio Branco do Sul: https://www.madeireirabairronovo.com.br/cidade/rio-branco-do-sul
+- Balsa Nova: https://www.madeireirabairronovo.com.br/cidade/balsa-nova
+- Itaperuçu: https://www.madeireirabairronovo.com.br/cidade/itaperucu
+- Tijucas do Sul: https://www.madeireirabairronovo.com.br/cidade/tijucas-do-sul
+- Piraquara: https://www.madeireirabairronovo.com.br/cidade/piraquara
 
-## 4. Modalidades de Orçamento e Venda
-- **Formas de Cotação:** WhatsApp (41) 3013-4692 ou formulário online do site.
-- **Valores:** Sob consulta de acordo com a bitola, tratamento (in natura ou CCA) e volume.
-- **Unidades de Venda:** Peça individual, Dúzia/Pacote, Metro Linear ou Metro Cúbico (m³).
-
-## 5. Principais URLs do Site Oficial
-- **Página Inicial:** https://www.madeireirabairronovo.com.br/
-- **Catálogo de Produtos:** https://www.madeireirabairronovo.com.br/produtos
-- **Guia de Madeira de Pinus:** https://www.madeireirabairronovo.com.br/madeira-de-pinus
-- **Calculadora e Tabela de Medidas:** https://www.madeireirabairronovo.com.br/medidas
-- **Tabela e Informações de Preços:** https://www.madeireirabairronovo.com.br/precos
-- **Sobre a Empresa:** https://www.madeireirabairronovo.com.br/sobre
-- **Página de Contato:** https://www.madeireirabairronovo.com.br/contato
-- **Blog Técnico:** https://www.madeireirabairronovo.com.br/blog
+## Como pedir orçamento
+Envie pelo WhatsApp (41) 3013-4692 a lista de peças com espessura, largura, comprimento e quantidade, a finalidade de uso e o bairro, cidade e CEP de recebimento. Preços, estoque, tratamento, frete e prazos não são publicados: são confirmados para cada pedido. Para uso estrutural, siga a especificação do responsável pelo projeto.

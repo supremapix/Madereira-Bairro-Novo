@@ -261,6 +261,42 @@ export const locations = [
     ]
   },
   {
+    "slug": "fazendinha",
+    "name": "Fazendinha",
+    "type": "bairro",
+    "url": "/bairro/fazendinha",
+    "heading": "Madeira para reforma de telhado no Fazendinha: o que separar antes de cotar",
+    "text": "Quem reforma o telhado de uma casa no Fazendinha costuma precisar de vigas, caibros e ripas em comprimentos diferentes. Antes de pedir o orçamento, separe a lista por função: o que sustenta, o que apoia as telhas e o que faz o acabamento. Anote a seção e o comprimento de cada peça conforme o projeto ou a avaliação de quem vai executar o serviço, e indique se alguma peça ficará aparente. Com essa relação em mãos, a cotação compara o mesmo material e evita trocas de seção decididas só pelo preço. Veja também <a href='/blog/reformas-residenciais-curitiba-madeira'>o que conferir antes de repor a madeira do telhado</a>.",
+    "products": ["vigas", "caibros", "ripas"]
+  },
+  {
+    "slug": "lindoia",
+    "name": "Lindóia",
+    "type": "bairro",
+    "url": "/bairro/lindoia",
+    "heading": "Caixaria e fôrmas no Lindóia: monte a lista por etapa da obra",
+    "text": "Para uma obra no Lindóia, a madeira de caixaria rende uma cotação mais clara quando a lista vem dividida por etapa: fundação, pilares, vigas e laje. Para cada etapa, informe tábuas, sarrafos e chapas de madeirite com espessura, largura, comprimento e quantidade. Se parte do material será reaproveitada de uma etapa para outra, diga isso na mensagem, para não pedir o mesmo item duas vezes. O guia <a href='/blog/tabuas-de-pinus-para-caixaria'>tábuas para caixaria: prepare o pedido</a> mostra como organizar essa relação antes de enviar pelo WhatsApp.",
+    "products": ["tabuas", "sarrafos", "madeirite"]
+  },
+  {
+    "slug": "parolin",
+    "name": "Parolin",
+    "type": "bairro",
+    "url": "/bairro/parolin",
+    "heading": "Deck e pergolado no Parolin: descreva a área externa na cotação",
+    "text": "Ao cotar madeira para deck ou pergolado no Parolin, descreva onde a estrutura será instalada: se pega chuva direta, se alguma peça fica perto do solo e se haverá cobertura sobre o pergolado. Envie o desenho ou a lista de réguas, barrotes e vigas do projeto, separando as peças de superfície das de sustentação. A exposição do local define os requisitos de acabamento e tratamento que precisam ser confirmados para o lote ofertado. Antes de fechar, leia <a href='/blog/pinus-autoclavado-cca-guia'>o que perguntar ao cotar pinus tratado</a>.",
+    "products": ["deck", "pergolado", "barrotes"]
+  },
+  {
+    "slug": "santa-quiteria",
+    "name": "Santa Quitéria",
+    "type": "bairro",
+    "url": "/bairro/santa-quiteria",
+    "heading": "Escoras e madeirite no Santa Quitéria: leve o projeto de escoramento",
+    "text": "Para cotar escoras e madeirite para uma laje no Santa Quitéria, leve a relação definida no projeto de escoramento: seção, comprimento e quantidade das escoras, além do tipo de chapa, espessura e dimensões do madeirite. A altura da laje, sozinha, não define a escora adequada, e o número de reutilizações da chapa varia conforme o uso e o cuidado no canteiro. Informe também o endereço completo e o acesso para descarga, para a loja consultar o frete junto com o material. Veja <a href='/blog/escoramento-de-laje-com-pinus'>quais informações enviar ao cotar escoras</a>.",
+    "products": ["escoras", "madeirite", "tabuas"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

@@ -1,8 +1,8 @@
 {
-  "date": "2026-10-18T14:09:40.783Z",
-  "pages": 79,
+  "date": "2026-12-09T19:16:08.615Z",
+  "pages": 84,
   "preservedRoutes": true,
-  "illustratedDetailPages": 70,
+  "illustratedDetailPages": 75,
   "shareDestinations": 6,
   "og": "1200x630",
   "faviconPngSizes": [
@@ -19,6 +19,6 @@
     32,
     48
   ],
-  "reactBundleBytes": 231906,
-  "reactBundleGzipBytes": 72507
+  "reactBundleBytes": 232107,
+  "reactBundleGzipBytes": 72564
 }

@@ -32,6 +32,7 @@
 - Contato: https://www.madeireirabairronovo.com.br/contato
 - Guias de compra: https://www.madeireirabairronovo.com.br/blog
 - Madeireira em Curitiba, como escolher e cotar: https://www.madeireirabairronovo.com.br/blog/madeireira-em-curitiba-como-escolher
+- Viga, caibro e ripa de pinus, qual é a diferença: https://www.madeireirabairronovo.com.br/blog/diferenca-viga-caibro-ripa-pinus
 
 ## Localidades com página de consulta
 - Sítio Cercado: https://www.madeireirabairronovo.com.br/bairro/sitio-cercado
@@ -58,6 +59,10 @@
 - Lindóia: https://www.madeireirabairronovo.com.br/bairro/lindoia
 - Parolin: https://www.madeireirabairronovo.com.br/bairro/parolin
 - Santa Quitéria: https://www.madeireirabairronovo.com.br/bairro/santa-quiteria
+- Caximba: https://www.madeireirabairronovo.com.br/bairro/caximba
+- Alto Boqueirão: https://www.madeireirabairronovo.com.br/bairro/alto-boqueirao
+- Augusta: https://www.madeireirabairronovo.com.br/bairro/augusta
+- Riviera: https://www.madeireirabairronovo.com.br/bairro/riviera
 - São José dos Pinhais: https://www.madeireirabairronovo.com.br/cidade/sao-jose-dos-pinhais
 - Araucária: https://www.madeireirabairronovo.com.br/cidade/araucaria
 - Pinhais: https://www.madeireirabairronovo.com.br/cidade/pinhais

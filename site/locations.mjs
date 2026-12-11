@@ -297,6 +297,42 @@ export const locations = [
     "products": ["escoras", "madeirite", "tabuas"]
   },
   {
+    "slug": "caximba",
+    "name": "Caximba",
+    "type": "bairro",
+    "url": "/bairro/caximba",
+    "heading": "Caixaria e escoramento com lista por etapa",
+    "text": "Para uma obra no Caximba, monte a lista de caixaria separando tábuas, sarrafos e chapas de madeirite por medida e quantidade, e deixe as escoras em uma relação própria, conforme o projeto de escoramento. Informe o endereço completo e o CEP para consultar fornecimento e frete, e descreva as condições de acesso para a descarga. Se preferir retirar, combine a separação do pedido na loja do Sítio Cercado antes de sair. Veja também o <a href='/blog/tabuas-de-pinus-para-caixaria'>guia de tábuas para caixaria</a>.",
+    "products": ["tabuas", "madeirite", "escoras"]
+  },
+  {
+    "slug": "alto-boqueirao",
+    "name": "Alto Boqueirão",
+    "type": "bairro",
+    "url": "/bairro/alto-boqueirao",
+    "heading": "Reforma de telhado: liste o que será reposto",
+    "text": "Em uma reforma de telhado no Alto Boqueirão, o orçamento fica mais claro quando a lista separa vigas, caibros e ripas que serão repostos daqueles que serão mantidos, sempre após a avaliação de quem responde pela cobertura. Anote seção, comprimento e quantidade de cada peça e envie fotos do telhado apenas como referência visual, sem substituir a especificação do projeto. Informe o endereço completo no Alto Boqueirão, com CEP, para consultar fornecimento e entrega. Leia o <a href='/blog/reformas-residenciais-curitiba-madeira'>guia de reforma de telhado</a> antes de fechar a lista.",
+    "products": ["caibros", "ripas", "vigas"]
+  },
+  {
+    "slug": "augusta",
+    "name": "Augusta",
+    "type": "bairro",
+    "url": "/bairro/augusta",
+    "heading": "Deck e pergolado com exposição descrita",
+    "text": "Para deck ou pergolado no Augusta, descreva onde a estrutura ficará: se pega chuva direta, se alguma peça ficará perto do solo e qual acabamento o projeto prevê. Separe no pedido as peças da superfície das peças de sustentação, como barrotes e vigas, com medidas e quantidades. Com o desenho ou a lista em mãos, envie o endereço completo no Augusta, com CEP, pelo WhatsApp para consultar fornecimento, tratamento e frete. Veja o <a href='/blog/pergolado-de-madeira-pinus-tratado'>guia de pergolado de pinus</a>.",
+    "products": ["deck", "pergolado", "barrotes"]
+  },
+  {
+    "slug": "riviera",
+    "name": "Riviera",
+    "type": "bairro",
+    "url": "/bairro/riviera",
+    "heading": "Painel ripado e acabamento com medidas finais",
+    "text": "Para um painel ripado ou outro acabamento em madeira no Riviera, informe as dimensões finais do painel e o aspecto que você espera da superfície, para a loja confirmar se o material ofertado atende a esse uso. Ripas e sarrafos têm funções diferentes na montagem: liste cada um com espessura, largura, comprimento e quantidade, sem tratar os dois como equivalentes. Envie a lista e o endereço completo no Riviera, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/como-fazer-painel-ripado-pinus'>guia de painel ripado de pinus</a>.",
+    "products": ["ripas", "sarrafos", "tabuas"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

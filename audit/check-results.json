@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09T19:16:07.906Z",
-  "pages": 84,
+  "date": "2026-12-11T19:17:19.358Z",
+  "pages": 89,
   "redirects": 10,
-  "internalReferencesChecked": 3105,
+  "internalReferencesChecked": 3298,
   "liveLocationUrlsCovered": 97,
   "products": 10,
-  "guides": 25,
-  "uniqueTitles": 84,
-  "uniqueDescriptions": 84,
+  "guides": 26,
+  "uniqueTitles": 89,
+  "uniqueDescriptions": 89,
   "calculator": "valid decimal and invalid quantity passed",
-  "htmlBytes": 21545,
+  "htmlBytes": 21569,
   "cssBytes": 12576,
   "jsBytes": 1916
 }

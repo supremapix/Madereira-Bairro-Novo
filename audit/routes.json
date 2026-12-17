@@ -369,6 +369,11 @@
       "statusCode": 301
     },
     {
+      "source": "/bairro/jardim-da-ordem",
+      "destination": "/bairro/tatuquara",
+      "statusCode": 301
+    },
+    {
       "source": "/bairro/cic-(cidade-industrial-de-curitiba)",
       "destination": "/bairro/cic",
       "statusCode": 301

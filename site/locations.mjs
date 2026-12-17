@@ -58,7 +58,7 @@ export const locations = [
     "type": "bairro",
     "url": "/bairro/tatuquara",
     "heading": "Fundação e cobertura em listas separadas",
-    "text": "Ao cotar madeira para o Tatuquara, identifique se o pedido atende à fundação ou à cobertura. Para fôrmas, encaminhe a relação de tábuas e chapas; para telhado, as peças e seções do projeto. Combine a data necessária de cada etapa antes de solicitar uma programação de entrega.",
+    "text": "Ao cotar madeira para o Tatuquara, identifique se o pedido atende à fundação ou à cobertura. Para fôrmas, encaminhe a relação de tábuas e chapas; para telhado, as peças e seções do projeto. Combine a data necessária de cada etapa antes de solicitar uma programação de entrega. No Jardim da Ordem, no Tatuquara, indique também o CEP de entrega e uma referência de acesso, como a Rua Juarez Távora. A loja confirma fornecimento e frete para o endereço informado.",
     "products": [
       "tabuas",
       "vigas",

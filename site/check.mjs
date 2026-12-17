@@ -32,8 +32,8 @@ assert.equal(legacy.length,36); assert.equal(missing.length,53);
 for(const l of legacy){const url='/'+l.type+'/'+l.slug;assert.ok(paths.has(url),url+' lost preserved page');assert.ok(!redirects.has(url),url+' unexpectedly redirected');}
 for(const url of missing){assert.ok(!paths.has(url)&&!redirects.has(url),url+' must remain 404');}
 for(const url of live)assert.ok(paths.has(url)||redirects.has(url)||missing.includes(url),url+' unclassified');
-for(const [from,to] of redirects)if(/^\/(bairro|cidade)\//.test(from))assert.equal(to,from.includes('cic')?'/bairro/cic':'/bairro/gabineto',from+' equivalent locality');
-assert.equal(redirects.size,10); assert.equal(paths.size,89);
+for(const [from,to] of redirects)if(/^\/(bairro|cidade)\//.test(from))assert.equal(to,from==='/bairro/jardim-da-ordem'?'/bairro/tatuquara':from.includes('cic')?'/bairro/cic':'/bairro/gabineto',from+' equivalent locality');
+assert.equal(redirects.size,11); assert.equal(paths.size,89);
 for(const file of fs.readdirSync(path.join(root,'public')).filter(n=>/^sitemap.*\.xml$/.test(n))){
  const xml=fs.readFileSync(path.join(root,'public',file),'utf8');
  for(const m of xml.matchAll(/<loc>https:\/\/www\.madeireirabairronovo\.com\.br([^<]*)<\/loc>/g)){const url=m[1]||'/';assert.ok(paths.has(url)||redirects.has(url)||url==='/sitemap.xml','Legacy URL lost '+url)}

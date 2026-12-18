@@ -333,6 +333,42 @@ export const locations = [
     "products": ["ripas", "sarrafos", "tabuas"]
   },
   {
+    "slug": "xapinhal",
+    "name": "Xapinhal",
+    "type": "bairro",
+    "url": "/bairro/xapinhal",
+    "heading": "Vizinho do Sítio Cercado: lista curta, conferência rápida",
+    "text": "O Xapinhal fica colado no Sítio Cercado, onde está a loja, e muita obra na região é reforma de casa e fechamento de terreno. Para cotar, separe a lista por uso: tábuas e sarrafos para caixaria e fechamentos, chapas de madeirite para fôrmas e vigas, caibros e ripas apenas com a especificação de quem responde pela cobertura. Informe o endereço completo no Xapinhal, com CEP, para consultar fornecimento e frete; pela proximidade, também vale combinar a retirada na loja, com o pedido separado antes de sair. Veja o <a href='/blog/tabuas-de-pinus-para-caixaria'>guia de tábuas para caixaria</a>.",
+    "products": ["tabuas", "sarrafos", "madeirite"]
+  },
+  {
+    "slug": "vila-osternack",
+    "name": "Vila Osternack",
+    "type": "bairro",
+    "url": "/bairro/vila-osternack",
+    "heading": "Escoramento e fôrmas com a lista do responsável pela obra",
+    "text": "Na Vila Osternack, no Sítio Cercado, o pedido mais comum é o de obra em andamento: escoras, tábuas e madeirite para lajes e fôrmas. Monte a lista a partir do projeto de escoramento, com seção, comprimento e quantidade de cada peça, sem deduzir quantidades por regra de metro quadrado. Informe o endereço completo na Vila Osternack, com CEP e as condições de acesso para a descarga, para consultar fornecimento e frete. Confira o <a href='/blog/escoramento-de-laje-com-pinus'>guia de escoramento de laje</a> antes de fechar a lista.",
+    "products": ["escoras", "tabuas", "madeirite"]
+  },
+  {
+    "slug": "sao-miguel",
+    "name": "São Miguel",
+    "type": "bairro",
+    "url": "/bairro/sao-miguel",
+    "heading": "Obra e reforma na região do CIC com lista por etapa",
+    "text": "Para uma obra ou reforma no São Miguel, na região do CIC, organize a compra por etapa: primeiro caixaria e escoramento, depois o madeiramento da cobertura e por fim os acabamentos. Cada etapa vira uma lista própria, com medidas e quantidades, o que evita misturar peças de funções diferentes no mesmo pedido. Informe o endereço completo no São Miguel, com CEP, e avise sobre portões e horários de descarga para consultar fornecimento e frete. O <a href='/blog/madeira-para-galpao-industrial'>guia de madeira para galpão</a> ajuda quem está montando estrutura maior.",
+    "products": ["tabuas", "escoras", "caibros"]
+  },
+  {
+    "slug": "guaira",
+    "name": "Guaíra",
+    "type": "bairro",
+    "url": "/bairro/guaira",
+    "heading": "Acabamento e área externa com medidas finais definidas",
+    "text": "No Guaíra, perto do Portão, os pedidos costumam ser de acabamento: painel ripado, deck e pergolado em casas e comércios. Para esses usos, informe as dimensões finais da peça e o aspecto esperado da superfície, e descreva a exposição da área externa, se pega chuva direta ou fica perto do solo. Ripas, sarrafos e réguas de deck entram em listas separadas, cada um com espessura, largura, comprimento e quantidade. Envie a lista e o endereço completo no Guaíra, com CEP, para consultar fornecimento e entrega. Veja o <a href='/blog/deck-de-pinus-tratado-como-fazer'>guia de deck de pinus</a>.",
+    "products": ["deck", "ripas", "pergolado"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

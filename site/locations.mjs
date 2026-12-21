@@ -369,6 +369,42 @@ export const locations = [
     "products": ["deck", "ripas", "pergolado"]
   },
   {
+    "slug": "vila-izabel",
+    "name": "Vila Izabel",
+    "type": "bairro",
+    "url": "/bairro/vila-izabel",
+    "heading": "Reforma e painel ripado com dimensões finais na lista",
+    "text": "Na Vila Izabel, entre o Portão e o Água Verde, os pedidos mais comuns são de reforma de casa e de acabamento interno. Para painel ripado e fechamentos leves, informe as dimensões finais de cada peça e o aspecto esperado da superfície, porque madeira serrada para obra e peça de acabamento aparente pedem preparações diferentes. Ripas e sarrafos entram em listas separadas, cada grupo com espessura, largura, comprimento e quantidade. Envie a lista e o endereço completo na Vila Izabel, com CEP, para consultar fornecimento e frete. Veja o <a href='/blog/como-fazer-painel-ripado-pinus'>guia de painel ripado de pinus</a> antes de fechar as medidas.",
+    "products": ["ripas", "sarrafos", "tabuas"]
+  },
+  {
+    "slug": "seminario",
+    "name": "Seminário",
+    "type": "bairro",
+    "url": "/bairro/seminario",
+    "heading": "Deck e pergolado com a exposição do local descrita",
+    "text": "No Seminário, bairro residencial vizinho do Batel, a procura costuma ser por área externa: deck, pergolado e peças de jardim em casas e condomínios. Para cotar, envie o desenho ou a lista de peças do projeto e descreva a exposição de cada parte: o que fica ao tempo, o que fica sob cobertura e o que fica perto do solo. Sem essa separação, a loja não consegue confirmar o material e o tratamento ofertados para o seu caso. Informe o endereço completo no Seminário, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/pergolado-de-madeira-pinus-tratado'>guia de pergolado de pinus</a>.",
+    "products": ["deck", "pergolado", "vigas"]
+  },
+  {
+    "slug": "guabirotuba",
+    "name": "Guabirotuba",
+    "type": "bairro",
+    "url": "/bairro/guabirotuba",
+    "heading": "Reposição de madeiramento de telhado pela lista do projeto",
+    "text": "No Guabirotuba, perto do Jardim Botânico e da UFPR, muita cotação é de reforma de telhado em casas antigas. Antes de pedir, o responsável pela obra avalia o madeiramento existente e define quais vigas, caibros e ripas serão repostos: repetir a medida da peça antiga, sem essa avaliação, pode manter a causa do problema. Monte a lista com seção, comprimento e quantidade de cada grupo, separados por função. Envie a lista e o endereço completo no Guabirotuba, com CEP, para consultar fornecimento e frete. O <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> explica como organizar a compra.",
+    "products": ["caibros", "vigas", "ripas"]
+  },
+  {
+    "slug": "jardim-das-americas",
+    "name": "Jardim das Américas",
+    "type": "bairro",
+    "url": "/bairro/jardim-das-americas",
+    "heading": "Caixaria e escoramento com a lista por etapa da obra",
+    "text": "Para uma obra no Jardim das Américas, na região leste de Curitiba, organize a compra por etapa: primeiro tábuas, sarrafos e madeirite das fôrmas, depois as escoras do plano de escoramento. Cada etapa vira uma lista própria, com medidas e quantidades, para a conferência da entrega bater com o pedido. Informe o endereço completo no Jardim das Américas, com CEP, e as condições de acesso e descarga, para consultar fornecimento e frete. Veja o <a href='/blog/escoramento-de-laje-com-pinus'>guia de escoramento de laje</a> antes de montar a lista.",
+    "products": ["tabuas", "escoras", "madeirite"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

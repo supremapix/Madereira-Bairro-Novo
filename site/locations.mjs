@@ -405,6 +405,42 @@ export const locations = [
     "products": ["tabuas", "escoras", "madeirite"]
   },
   {
+    "slug": "capao-da-imbuia",
+    "name": "Capão da Imbuia",
+    "type": "bairro",
+    "url": "/bairro/capao-da-imbuia",
+    "heading": "Madeiramento de telhado com a lista separada por função",
+    "text": "No Capão da Imbuia, na zona leste de Curitiba, perto da divisa com Pinhais e do Museu de História Natural, predominam casas térreas e reformas de telhado. Para cotar a reposição do madeiramento, o responsável pela obra define quais vigas, caibros e ripas serão trocados e monta a lista separando cada grupo por seção, comprimento e quantidade. Repetir a medida da peça antiga sem avaliar o conjunto pode manter o problema que motivou a reforma. Envie a lista e o endereço completo no Capão da Imbuia, com CEP, para consultar fornecimento e frete. Veja o <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> antes de fechar o pedido.",
+    "products": ["caibros", "vigas", "ripas"]
+  },
+  {
+    "slug": "centro",
+    "name": "Centro",
+    "type": "bairro",
+    "url": "/bairro/centro",
+    "heading": "Acabamento e reforma em apartamento com acesso combinado",
+    "text": "No Centro de Curitiba, a maioria dos pedidos é de reforma em apartamento ou sala comercial: ripas e sarrafos para painel ripado, fechamentos leves e ajustes de acabamento. Informe as dimensões finais de cada peça e o aspecto esperado da superfície, porque peça aparente pede preparação diferente da madeira de obra. Como o Centro tem prédios com elevador, síndico e janelas de descarga restritas, informe o endereço completo, o CEP e as regras de acesso e horário do condomínio ao cotar, para a entrega ser combinada sem imprevisto. Confira o <a href='/blog/como-fazer-painel-ripado-pinus'>guia de painel ripado de pinus</a>.",
+    "products": ["ripas", "sarrafos", "tabuas"]
+  },
+  {
+    "slug": "reboucas",
+    "name": "Rebouças",
+    "type": "bairro",
+    "url": "/bairro/reboucas",
+    "heading": "Caixaria e fôrmas para obra e reforma em casa antiga",
+    "text": "No Rebouças, bairro central de ruas antigas entre o Centro e o Água Verde, são comuns reformas de casas e pequenas obras com ampliação. Para a etapa de fundação e estrutura, organize a lista de caixaria por etapa: tábuas das fôrmas, sarrafos do travamento e madeirite quando o projeto usa chapas, cada grupo com espessura, largura, comprimento e quantidade. Não misture a caixaria com o material de acabamento no mesmo grupo. Envie a lista e o endereço completo no Rebouças, com CEP, informando largura da rua e local de descarga, para consultar fornecimento e frete. Veja o <a href='/blog/tabuas-de-pinus-para-caixaria'>guia de tábuas para caixaria</a>.",
+    "products": ["tabuas", "sarrafos", "madeirite"]
+  },
+  {
+    "slug": "cristo-rei",
+    "name": "Cristo Rei",
+    "type": "bairro",
+    "url": "/bairro/cristo-rei",
+    "heading": "Deck e pergolado com a exposição de cada parte descrita",
+    "text": "No Cristo Rei, vizinho do Jardim Botânico, a procura frequente é por área externa em casas e sobrados: deck, pergolado e peças de quintal e jardim. Para cotar, envie o desenho ou a lista de peças do projeto e descreva a exposição de cada parte: o que fica ao tempo, o que fica sob cobertura e o que fica perto do solo ou de piscina. Essa separação é o que permite à loja confirmar o material e o tratamento ofertados para o seu caso. Informe o endereço completo no Cristo Rei, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/deck-de-pinus-tratado-como-fazer'>guia de deck de pinus</a> antes de montar a lista.",
+    "products": ["deck", "pergolado", "vigas"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

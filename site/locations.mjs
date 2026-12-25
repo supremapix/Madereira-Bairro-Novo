@@ -441,6 +441,42 @@ export const locations = [
     "products": ["deck", "pergolado", "vigas"]
   },
   {
+    "slug": "jardim-botanico",
+    "name": "Jardim Botânico",
+    "type": "bairro",
+    "url": "/bairro/jardim-botanico",
+    "heading": "Área externa e jardim com a exposição de cada peça anotada",
+    "text": "No Jardim Botânico, bairro que leva o nome do parque mais conhecido de Curitiba, predominam casas e sobrados com quintal, jardim e área de lazer. A procura frequente é por deck, pergolado e fechamentos de jardim. Para cotar, envie o desenho ou a lista de peças do projeto e descreva a exposição de cada parte: o que fica ao tempo, o que fica sob cobertura e o que fica encostado no solo. Essa separação permite à loja confirmar o material e o tratamento ofertados para o seu caso. Informe o endereço completo no Jardim Botânico, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/pergolado-de-madeira-pinus-tratado'>guia de pergolado de pinus</a> antes de montar a lista.",
+    "products": ["pergolado", "deck", "tabuas"]
+  },
+  {
+    "slug": "merces",
+    "name": "Mercês",
+    "type": "bairro",
+    "url": "/bairro/merces",
+    "heading": "Reforma de casa antiga com a lista separada por etapa",
+    "text": "Nas Mercês, bairro tradicional entre o Centro e o Bigorrilho, são comuns reformas de casas antigas, com troca de assoalho, ajustes de telhado e ampliações. Organize a lista por etapa: primeiro o madeiramento que será substituído, com vigas, caibros e ripas medidos no local; depois as peças de acabamento, com as dimensões finais de cada uma. Não some as duas etapas num grupo só, porque a conferência da entrega fica confusa. Envie a lista e o endereço completo nas Mercês, com CEP, informando a largura da rua e o local de descarga, para consultar fornecimento e frete. Veja o <a href='/blog/diferenca-viga-caibro-ripa-pinus'>guia de viga, caibro e ripa</a>.",
+    "products": ["vigas", "caibros", "ripas"]
+  },
+  {
+    "slug": "bom-retiro",
+    "name": "Bom Retiro",
+    "type": "bairro",
+    "url": "/bairro/bom-retiro",
+    "heading": "Caixaria e escoramento para obra em rua estreita",
+    "text": "No Bom Retiro, bairro pequeno e central, vizinho do Centro Cívico, as obras costumam ser reformas e construções em lotes estreitos, com pouco espaço de canteiro. Para a etapa de estrutura, monte a lista de caixaria e escoramento separada por pavimento: tábuas das fôrmas, escoras e madeirite, cada grupo com medidas e quantidades. Como o espaço de armazenamento é curto, combine a entrega por etapa em vez de receber tudo de uma vez. Envie a lista e o endereço completo no Bom Retiro, com CEP, avisando sobre restrições de acesso e horário, para consultar fornecimento e frete. Confira o <a href='/blog/escoramento-de-laje-com-pinus'>guia de escoramento de laje</a>.",
+    "products": ["escoras", "tabuas", "madeirite"]
+  },
+  {
+    "slug": "ahu",
+    "name": "Ahú",
+    "type": "bairro",
+    "url": "/bairro/ahu",
+    "heading": "Telhado e cobertura com a reposição medida peça a peça",
+    "text": "No Ahú, bairro residencial da zona norte, perto do Juvevê e do Cabral, predominam casas térreas e sobrados com telhado de telha cerâmica ou fibrocimento. Quando a reforma é de cobertura, o responsável pela obra mede peça a peça o que será trocado e monta a lista de vigas, caibros e ripas separando cada grupo por seção, comprimento e quantidade. Trocar só a peça aparente sem avaliar o conjunto pode manter o problema que motivou a reforma. Envie a lista e o endereço completo no Ahú, com CEP, para consultar fornecimento e frete. Veja o <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> antes de fechar o pedido.",
+    "products": ["caibros", "vigas", "ripas"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

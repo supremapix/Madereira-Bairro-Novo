@@ -477,6 +477,42 @@ export const locations = [
     "products": ["caibros", "vigas", "ripas"]
   },
   {
+    "slug": "juveve",
+    "name": "Juvevê",
+    "type": "bairro",
+    "url": "/bairro/juveve",
+    "heading": "Área externa e acabamento com as medidas finais de cada peça",
+    "text": "No Juvevê, bairro residencial da zona norte, entre o Cabral e o Hugo Lange, predominam casas e sobrados com quintal, varanda e área de lazer. As consultas frequentes são deck, pergolado e peças de acabamento, como painel ripado. Para cotar, envie o desenho ou a lista com as dimensões finais de cada peça e descreva a exposição de cada trecho: o que fica ao tempo, o que fica sob cobertura e o que fica encostado no solo. Essa separação permite à loja confirmar o material e o tratamento ofertados para o seu caso. Informe o endereço completo no Juvevê, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/como-fazer-painel-ripado-pinus'>guia de painel ripado de pinus</a> antes de montar a lista.",
+    "products": ["deck", "pergolado", "tabuas"]
+  },
+  {
+    "slug": "cabral",
+    "name": "Cabral",
+    "type": "bairro",
+    "url": "/bairro/cabral",
+    "heading": "Reposição de telhado medida peça a peça no projeto",
+    "text": "No Cabral, bairro tradicional da zona norte, com casas, sobrados e prédios baixos, são comuns reformas de cobertura e ampliações. Quando a reforma é de telhado, o responsável pela obra mede peça a peça o que será trocado e monta a lista de vigas, caibros e ripas separando cada grupo por seção, comprimento e quantidade. Trocar só a peça aparente sem avaliar o conjunto pode manter o problema que motivou a reforma. Envie a lista e o endereço completo no Cabral, com CEP, informando o ponto de descarga, para consultar fornecimento e frete. Veja o <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> antes de fechar o pedido.",
+    "products": ["vigas", "caibros", "ripas"]
+  },
+  {
+    "slug": "alto-da-gloria",
+    "name": "Alto da Glória",
+    "type": "bairro",
+    "url": "/bairro/alto-da-gloria",
+    "heading": "Obra e reforma por etapa em bairro central e movimentado",
+    "text": "No Alto da Glória, bairro central vizinho do Centro Cívico e do Juvevê, as obras costumam ser reformas de casas e prédios em ruas movimentadas, com pouco espaço de canteiro. Monte a lista separada por etapa: primeiro caixaria e escoramento, com tábuas, escoras e madeirite medidos e contados; depois as peças de acabamento, com as dimensões finais. Como o espaço de armazenamento é curto, combine a entrega por etapa em vez de receber tudo de uma vez. Envie a lista e o endereço completo no Alto da Glória, com CEP, avisando sobre restrições de acesso e horário de descarga, para consultar fornecimento e frete. Confira o <a href='/blog/madeira-para-tapume-de-obra'>guia de madeira para tapume de obra</a>.",
+    "products": ["tabuas", "escoras", "madeirite"]
+  },
+  {
+    "slug": "alto-da-rua-xv",
+    "name": "Alto da Rua XV",
+    "type": "bairro",
+    "url": "/bairro/alto-da-rua-xv",
+    "heading": "Acabamento e reforma comercial com medidas finais conferidas",
+    "text": "No Alto da Rua XV, bairro central de Curitiba, predominam prédios, comércios e reformas internas de salas e lojas. A procura frequente é por peças de acabamento, como ripas e sarrafos para painéis, divisórias leves e ajustes de forro, além de tábuas para montagens internas. Envie as dimensões finais de cada peça, com quantidades, porque em reforma interna a medida comercial pode não corresponder ao encaixe previsto no ambiente. Informe o endereço completo no Alto da Rua XV, com CEP, e as regras de acesso e horário de descarga do prédio, para consultar fornecimento e frete. Veja o <a href='/blog/como-fazer-painel-ripado-pinus'>guia de painel ripado de pinus</a>.",
+    "products": ["ripas", "sarrafos", "tabuas"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

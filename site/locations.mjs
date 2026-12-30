@@ -513,6 +513,42 @@ export const locations = [
     "products": ["ripas", "sarrafos", "tabuas"]
   },
   {
+    "slug": "sao-francisco",
+    "name": "São Francisco",
+    "type": "bairro",
+    "url": "/bairro/sao-francisco",
+    "heading": "Reforma de casa antiga começa pela avaliação do madeiramento",
+    "text": "No São Francisco, bairro central vizinho do Largo da Ordem e do Centro Histórico, predominam casas antigas, sobrados e imóveis de uso misto. Nas reformas, o ponto de partida costuma ser o telhado: o responsável pela obra avalia vigas, caibros e ripas peça a peça e monta a lista só do que será trocado, separando cada grupo por seção, comprimento e quantidade. Trocar a peça aparente sem avaliar o conjunto pode manter o problema que motivou a reforma. Envie a lista e o endereço completo no São Francisco, com CEP, informando o ponto de descarga, para consultar fornecimento e frete. Veja o <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> antes de fechar o pedido.",
+    "products": ["vigas", "caibros", "ripas"]
+  },
+  {
+    "slug": "centro-civico",
+    "name": "Centro Cívico",
+    "type": "bairro",
+    "url": "/bairro/centro-civico",
+    "heading": "Reforma comercial e institucional com lista separada por etapa",
+    "text": "No Centro Cívico, bairro central de Curitiba, sede de órgãos públicos e prédios comerciais, as obras frequentes são reformas de salas, lojas e prédios com regras rígidas de acesso e horário de descarga. Monte a lista separada por etapa: primeiro o material de obra, como tábuas, escoras e madeirite para caixaria e tapume; depois as peças de acabamento, com as dimensões finais de cada uma. Envie a lista e o endereço completo no Centro Cívico, com CEP, avisando sobre as regras de acesso e o horário permitido para descarga, para consultar fornecimento e frete. Confira o <a href='/blog/madeira-para-tapume-de-obra'>guia de madeira para tapume de obra</a>.",
+    "products": ["tabuas", "escoras", "madeirite"]
+  },
+  {
+    "slug": "prado-velho",
+    "name": "Prado Velho",
+    "type": "bairro",
+    "url": "/bairro/prado-velho",
+    "heading": "Quintal, deck e pergolado com a exposição de cada trecho descrita",
+    "text": "No Prado Velho, bairro residencial vizinho do Jardim Botânico e da região da PUCPR, predominam casas com quintal e área de lazer. As consultas frequentes são deck, pergolado e fechamento de área externa. Para cotar, envie o desenho ou a lista com as dimensões finais de cada peça e descreva a exposição de cada trecho: o que fica ao tempo, o que fica sob cobertura e o que fica encostado no solo. Essa separação permite à loja confirmar o material e o tratamento ofertados para o seu caso. Informe o endereço completo no Prado Velho, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/pergolado-de-madeira-pinus-tratado'>guia de pergolado de pinus</a> antes de montar a lista.",
+    "products": ["deck", "pergolado", "tabuas"]
+  },
+  {
+    "slug": "cascatinha",
+    "name": "Cascatinha",
+    "type": "bairro",
+    "url": "/bairro/cascatinha",
+    "heading": "Cerca, portão e área externa medidos no local antes da lista",
+    "text": "Na Cascatinha, bairro residencial entre o Vista Alegre e o São Braz, com casas e terrenos amplos, são comuns cercas, fechamentos e melhorias de área externa. Antes da lista, meça no local o comprimento total de cada trecho, a altura prevista e os pontos de portão e de esquina, porque cada um pede peças em quantidade e comprimento diferentes. Envie as medidas e o endereço completo na Cascatinha, com CEP, para consultar fornecimento e entrega, e descreva se o fechamento fica ao tempo ou sob cobertura. Veja o <a href='/blog/madeira-para-cerca-fechamento-pinus'>guia de madeira para cerca e fechamento</a> antes de fechar o pedido.",
+    "products": ["tabuas", "sarrafos", "barrotes"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

@@ -549,6 +549,42 @@ export const locations = [
     "products": ["tabuas", "sarrafos", "barrotes"]
   },
   {
+    "slug": "sao-braz",
+    "name": "São Braz",
+    "type": "bairro",
+    "url": "/bairro/sao-braz",
+    "heading": "Telhado e cobertura com a lista conferida peça a peça",
+    "text": "No São Braz, bairro residencial da zona oeste de Curitiba, vizinho da Cascatinha e do Santo Inácio, predominam casas com telhado aparente e reformas de cobertura. O pedido frequente começa pela avaliação do madeiramento: o responsável pela obra confere vigas, caibros e ripas e monta a lista só do que será trocado, com seção, comprimento e quantidade de cada grupo. Envie a lista e o endereço completo no São Braz, com CEP, informando o ponto de descarga, para consultar fornecimento e frete. Veja o <a href='/blog/madeira-para-telhado'>guia de madeira para telhado</a> antes de fechar o pedido.",
+    "products": ["vigas", "caibros", "ripas"]
+  },
+  {
+    "slug": "orleans",
+    "name": "Orleans",
+    "type": "bairro",
+    "url": "/bairro/orleans",
+    "heading": "Obra nova e ampliação com material separado por etapa",
+    "text": "No Orleans, bairro residencial próximo da BR-277 e do Campo Comprido, são comuns obras novas, ampliações e galpões leves. Monte a lista separada por etapa: primeiro tábuas, escoras e madeirite para caixaria, fôrmas e tapume; depois as peças do telhado e do acabamento, cada grupo com suas medidas finais. Envie a lista e o endereço completo no Orleans, com CEP, para consultar fornecimento e entrega de cada etapa. Confira o <a href='/blog/madeira-para-tapume-de-obra'>guia de madeira para tapume de obra</a>.",
+    "products": ["tabuas", "escoras", "madeirite"]
+  },
+  {
+    "slug": "santo-inacio",
+    "name": "Santo Inácio",
+    "type": "bairro",
+    "url": "/bairro/santo-inacio",
+    "heading": "Deck, pergolado e área externa com a exposição descrita",
+    "text": "No Santo Inácio, bairro residencial vizinho do São Braz e do Mossunguê, predominam casas com quintal, deck e área de lazer. As consultas frequentes são deck, pergolado e fechamento de área externa. Para cotar, envie o desenho ou a lista com as dimensões finais de cada peça e descreva a exposição de cada trecho: o que fica ao tempo, o que fica sob cobertura e o que fica encostado no solo. Informe o endereço completo no Santo Inácio, com CEP, para consultar fornecimento e entrega. Confira o <a href='/blog/pergolado-de-madeira-pinus-tratado'>guia de pergolado de pinus</a> antes de montar a lista.",
+    "products": ["deck", "pergolado", "tabuas"]
+  },
+  {
+    "slug": "campina-do-siqueira",
+    "name": "Campina do Siqueira",
+    "type": "bairro",
+    "url": "/bairro/campina-do-siqueira",
+    "heading": "Reforma e manutenção com medidas tiradas no local",
+    "text": "Na Campina do Siqueira, bairro residencial entre o Bigorrilho e o Campo Comprido, as demandas frequentes são reformas de casas, troca de peças do telhado e manutenção de áreas externas. Antes da lista, meça no local cada peça que será trocada e anote seção, comprimento e quantidade por grupo, separando o que é estrutura do que é acabamento. Envie as medidas e o endereço completo na Campina do Siqueira, com CEP, para consultar fornecimento e entrega. Veja o <a href='/blog/diferenca-viga-caibro-ripa-pinus'>guia viga, caibro e ripa</a> antes de fechar o pedido.",
+    "products": ["caibros", "ripas", "sarrafos"]
+  },
+  {
     "slug": "sao-jose-dos-pinhais",
     "name": "São José dos Pinhais",
     "type": "cidade",

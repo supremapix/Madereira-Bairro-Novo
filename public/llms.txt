@@ -39,6 +39,7 @@
 - Barrote de pinus, para que serve e como cotar: https://www.madeireirabairronovo.com.br/blog/barrotes-de-pinus-para-que-serve
 - Escora de pinus, para que serve e como cotar: https://www.madeireirabairronovo.com.br/blog/escoras-de-pinus-para-que-serve
 - Caibro de pinus, para que serve e como cotar: https://www.madeireirabairronovo.com.br/blog/caibros-de-pinus-para-que-serve
+- Ripa de pinus, para que serve e como cotar: https://www.madeireirabairronovo.com.br/blog/ripas-de-pinus-para-que-serve
 
 ## Localidades com página de consulta
 - Sítio Cercado: https://www.madeireirabairronovo.com.br/bairro/sitio-cercado
@@ -85,6 +86,10 @@
 - Centro Cívico: https://www.madeireirabairronovo.com.br/bairro/centro-civico
 - Prado Velho: https://www.madeireirabairronovo.com.br/bairro/prado-velho
 - Cascatinha: https://www.madeireirabairronovo.com.br/bairro/cascatinha
+- São Braz: https://www.madeireirabairronovo.com.br/bairro/sao-braz
+- Orleans: https://www.madeireirabairronovo.com.br/bairro/orleans
+- Santo Inácio: https://www.madeireirabairronovo.com.br/bairro/santo-inacio
+- Campina do Siqueira: https://www.madeireirabairronovo.com.br/bairro/campina-do-siqueira
 - Xapinhal: https://www.madeireirabairronovo.com.br/bairro/xapinhal
 - Vila Osternack: https://www.madeireirabairronovo.com.br/bairro/vila-osternack
 - São Miguel: https://www.madeireirabairronovo.com.br/bairro/sao-miguel
